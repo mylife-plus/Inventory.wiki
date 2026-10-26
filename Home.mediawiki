@@ -1,7 +1,7 @@
 {| class="wikitable sortable"
 |-
 ! Submitted at
-! ✍️ Feedback Type
+! ✍️ Feedback
 ! Untitled long answer field
 |-
 | 2026-10-26 20:13:54 || 🛠️ Improvement || make this better
